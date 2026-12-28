@@ -1,0 +1,11 @@
+# Configuration Netlify pour « Zap ! » (devine la série)
+
+[build]
+  publish = "."                     # fichiers statiques servis depuis la racine
+  functions = "netlify/functions"   # dossier des fonctions serverless
+
+# Tout appel /api/... est redirigé vers la fonction proxy (qui ajoute la clé).
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/tmdb/:splat"
+  status = 200

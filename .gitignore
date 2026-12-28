@@ -1,0 +1,8 @@
+# Ne jamais committer la clé
+.env
+
+# Caches / divers
+__pycache__/
+*.pyc
+.DS_Store
+.netlify/
